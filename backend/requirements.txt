@@ -1,0 +1,55 @@
+# FastAPI
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+pymysql
+alembic
+
+# Validation
+pydantic
+pydantic-settings
+
+# WebSocket
+websockets
+
+# Video processing
+opencv-python
+numpy
+
+# HTTP client
+httpx
+aiohttp
+
+# Config
+pyyaml
+python-dotenv
+
+# Logging
+loguru
+
+# JWT Auth
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+
+# CORS
+starlette
+
+# Utils
+python-dateutil
+
+# System monitor
+psutil
+
+# AI Models
+ultralytics
+
+# PaddleOCR
+paddleocr
+paddlepaddle
+
+# SciPy
+scipy

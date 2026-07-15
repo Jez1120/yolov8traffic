@@ -1,0 +1,940 @@
+{
+  "rootHash": "77f61536a0af3484aa777dddacd697af35b363361b55075b04f7a8fc05b16698",
+  "timestamp": 1784047782658,
+  "fileCount": 52,
+  "files": [
+    {
+      "path": "debug_routes.py",
+      "hash": "388e00f5fb7e120faceb58d69af2dc04aec976696eebd25808f942f911a7cd6b",
+      "size": 1607,
+      "modified": 1784047675597.3333
+    },
+    {
+      "path": "frontend\\vite.config.js",
+      "hash": "81b609b3f4ae7da983daf0452601c4f876fa92dffd5078f539cbb39642294646",
+      "size": 453,
+      "modified": 1784047675778.2527
+    },
+    {
+      "path": "frontend\\src\\App.vue",
+      "hash": "ebd28765511a588108b9ddea97d3264d99a76f815bc49944a1d2e8245d30999f",
+      "size": 8004,
+      "modified": 1784047675788.2517
+    },
+    {
+      "path": "frontend\\src\\main.js",
+      "hash": "6db6e7f4e21a33383d4fb0fef5a44aed8dc8aced73060688a9cbdfdcf7ae697a",
+      "size": 507,
+      "modified": 1784047675794.2534
+    },
+    {
+      "path": "frontend\\src\\views\\Alerts.vue",
+      "hash": "405a5c635b8020ec62bc933c771581cb867ff4ea057f43adcd66bc1540a1438a",
+      "size": 9872,
+      "modified": 1784047675869.767
+    },
+    {
+      "path": "frontend\\src\\views\\Devices.vue",
+      "hash": "d69686e7a2c665d7f75869fe637ad851331d44f7c4ab99c646bf318fe9224eb1",
+      "size": 8191,
+      "modified": 1784047675873.7698
+    },
+    {
+      "path": "frontend\\src\\views\\Layout.vue",
+      "hash": "bdbc6594954f0dd20e9cea8b1fbc2d9b7ce6641624cda81a4b3572b9082bcd1b",
+      "size": 14085,
+      "modified": 1784047675878.7693
+    },
+    {
+      "path": "frontend\\src\\views\\Login.vue",
+      "hash": "e8ea64326a93659b3ff39eb23e31324ac13e0019e24835aeb401e60bc832ddac",
+      "size": 7246,
+      "modified": 1784047675883.769
+    },
+    {
+      "path": "frontend\\src\\views\\Statistics.vue",
+      "hash": "561c42443540a6f38af659cb4047789892c561659b0246798fa4610d32450b7b",
+      "size": 15953,
+      "modified": 1784047675888.7695
+    },
+    {
+      "path": "frontend\\src\\views\\System.vue",
+      "hash": "03913079dbf22f6ea089875952b8e87b3e0f6c4748e4b6ffa1ab1cd22475b094",
+      "size": 13198,
+      "modified": 1784047675892.769
+    },
+    {
+      "path": "frontend\\src\\views\\Whitelist.vue",
+      "hash": "0663a2fa2f21b49864fe3b1c454ad1d8a504831139210b8f3fd01a4f11fba019",
+      "size": 13483,
+      "modified": 1784047675898.7698
+    },
+    {
+      "path": "frontend\\src\\views\\monitor\\CongestionMonitor.vue",
+      "hash": "e3fba7b1570f6b8f6592d83b2f2cbd2f1066eecf1649d6429410e83fef80b67b",
+      "size": 7675,
+      "modified": 1784047675907.808
+    },
+    {
+      "path": "frontend\\src\\views\\monitor\\GateMonitor.vue",
+      "hash": "b4beecbc19c1744795c2a3b05f8b0ea60e408b9771e1cd6c4d5bfde159672912",
+      "size": 18534,
+      "modified": 1784047675912.8083
+    },
+    {
+      "path": "frontend\\src\\views\\monitor\\ParkingMonitor.vue",
+      "hash": "7f932905bf4f8d2ba74113ff1199d304b0b14f9cf1117aa16ca097e3575fddc6",
+      "size": 16201,
+      "modified": 1784047675917.8086
+    },
+    {
+      "path": "frontend\\src\\views\\monitor\\RoadMonitor.vue",
+      "hash": "678549d574d1659be83ef10bb83bb3a7eb75735e8a43d7964c80f56009a67b8b",
+      "size": 7250,
+      "modified": 1784047675922.8079
+    },
+    {
+      "path": "frontend\\src\\router\\index.js",
+      "hash": "6d5f52df547adfdb732292a013ac736bd2add362c615951e4f072440e65044d1",
+      "size": 3548,
+      "modified": 1784047675859.7666
+    },
+    {
+      "path": "frontend\\src\\components\\FlvPlayer.vue",
+      "hash": "e772ebfc16ed7d57c4ae84f87545d9411e18a63fe8c5a1418765aff5ca8bc91b",
+      "size": 6138,
+      "modified": 1784047675842.258
+    },
+    {
+      "path": "frontend\\src\\components\\VideoStream.vue",
+      "hash": "5c0793874fca9095494c2a94128e1d5ef03dfb25283383c2ab79df6d1c95c1bb",
+      "size": 13096,
+      "modified": 1784047675846.7632
+    },
+    {
+      "path": "frontend\\src\\components\\VideoUploadBtn.vue",
+      "hash": "1f0d2a80c4c75d25602e721462612c06d0a4bade082889bef1e846eb9619edea",
+      "size": 1540,
+      "modified": 1784047675851.7686
+    },
+    {
+      "path": "frontend\\src\\api\\alerts.js",
+      "hash": "a79bc0ff1a81faa8656c510f4a8da58de3e5a7ecf6cc64015c618475202c7df9",
+      "size": 517,
+      "modified": 1784047675801.251
+    },
+    {
+      "path": "frontend\\src\\api\\auth.js",
+      "hash": "b84335d707c0318a49b099c51200ab538246c1e44dfe095f9616d4d6150b66c5",
+      "size": 571,
+      "modified": 1784047675805.2534
+    },
+    {
+      "path": "frontend\\src\\api\\devices.js",
+      "hash": "ebbc88b9a29befbe78caee19be5dba3224291dfdba77b6b3cba822e29f417b46",
+      "size": 627,
+      "modified": 1784047675809.252
+    },
+    {
+      "path": "frontend\\src\\api\\index.js",
+      "hash": "fb19ef2ddbb7182c41d97b0f605db8e70772453c4f1cd736bdf4afc1ffe3b76a",
+      "size": 4777,
+      "modified": 1784047675813.2527
+    },
+    {
+      "path": "frontend\\src\\api\\models.js",
+      "hash": "c855a6affa9ced0dc3219f60180244e189a0371a69429efcc0c124ad67b8f3e1",
+      "size": 1251,
+      "modified": 1784047675817.253
+    },
+    {
+      "path": "frontend\\src\\api\\plates.js",
+      "hash": "15a5f831ddf84c643b7e7b8a52d75479d05f56104422e0b93e452a22e5a22d28",
+      "size": 540,
+      "modified": 1784047675821.253
+    },
+    {
+      "path": "frontend\\src\\api\\request.js",
+      "hash": "8fddb7dc1ccddbbebaed63f53f0730289bc6c9a74d2f9d3ff99935772701434f",
+      "size": 1793,
+      "modified": 1784047675825.252
+    },
+    {
+      "path": "frontend\\src\\api\\statistics.js",
+      "hash": "66de3bb8d1a27b415aee93027082f101ad3592edbaae22c8aa878d24fbfc3c4b",
+      "size": 1706,
+      "modified": 1784047675829.2522
+    },
+    {
+      "path": "frontend\\src\\api\\whitelist.js",
+      "hash": "8942511027c2ee8fcc1332345a15773c822e0651d9e54ce1d97833dbc3a005c9",
+      "size": 1561,
+      "modified": 1784047675833.257
+    },
+    {
+      "path": "backend\\app\\main.py",
+      "hash": "dc45ac21b6d388e33f5e6d4f1d544606ed1b6987d24ffe0bc6bf716ad76b3a93",
+      "size": 7762,
+      "modified": 1784047675620.334
+    },
+    {
+      "path": "backend\\app\\services\\model_service.py",
+      "hash": "b9e97c9e76cd2227785b4a63917e788a258d43277841e62dd74e5336b5632f5b",
+      "size": 66851,
+      "modified": 1784047675748.0828
+    },
+    {
+      "path": "backend\\app\\services\\video_service.py",
+      "hash": "5b8cfaf231584d3be06066c34bfe0084f9fa216fa1cd4303bdf5639bbe83b0ee",
+      "size": 19650,
+      "modified": 1784047675752.082
+    },
+    {
+      "path": "backend\\app\\schemas\\schemas.py",
+      "hash": "b7eb4cc18dd9ed8bec5234c90ead5d7ef3e2355092b1d383c6beebec58f90de4",
+      "size": 10001,
+      "modified": 1784047675738.5586
+    },
+    {
+      "path": "backend\\app\\schemas\\__init__.py",
+      "hash": "11d9ce25ab079cef337b517a230ec7e5ff78f7cb3edf481d9cb7b8a740de4115",
+      "size": 1029,
+      "modified": 1784047675733.5586
+    },
+    {
+      "path": "backend\\app\\core\\auth_utils.py",
+      "hash": "2b55cb86709baa3657f59901d6dd2a39104a77524b9dd8afa7f5f3226f116515",
+      "size": 3336,
+      "modified": 1784047675706.7522
+    },
+    {
+      "path": "backend\\app\\core\\config.py",
+      "hash": "1733779def5729647e458395de5a6ec07243862bfeb450101274394563cbe467",
+      "size": 3226,
+      "modified": 1784047675712.7517
+    },
+    {
+      "path": "backend\\app\\core\\database.py",
+      "hash": "c4b634fc03f8d2a70800ae8850e5742f89bcb75129be87156d80957eb499d333",
+      "size": 683,
+      "modified": 1784047675718.7517
+    },
+    {
+      "path": "backend\\app\\core\\db_persistence.py",
+      "hash": "598fffe26735ee26467321d7e79be4165863503330429512455bc84c919ad1e6",
+      "size": 7586,
+      "modified": 1784047675722.7524
+    },
+    {
+      "path": "backend\\app\\core\\__init__.py",
+      "hash": "29771e97cf32d788df4bbfc8aace20c259d13de2f6545fe1fe23d32572a67e03",
+      "size": 175,
+      "modified": 1784047675701.7517
+    },
+    {
+      "path": "backend\\app\\api\\alerts.py",
+      "hash": "76d8001a5b542a14fc5a9cb7543179a0d8390523206a5be6780b1cd904394bf4",
+      "size": 4010,
+      "modified": 1784047675632.7493
+    },
+    {
+      "path": "backend\\app\\api\\api.py",
+      "hash": "bb1ff6a22685f848d0ecd26896f796a80ac0e7581c39ab876a45a41a989334f9",
+      "size": 1425,
+      "modified": 1784047675637.7495
+    },
+    {
+      "path": "backend\\app\\api\\auth.py",
+      "hash": "95822f70730a4473877ef493f7fb13df8e90c0791b57c6769439d68abd49dbb3",
+      "size": 2769,
+      "modified": 1784047675641.7832
+    },
+    {
+      "path": "backend\\app\\api\\configs.py",
+      "hash": "f0b77c9e57bc81652a3bf801126f5a1f6bc2819584b70874770ed46c738b7c84",
+      "size": 5995,
+      "modified": 1784047675647.2986
+    },
+    {
+      "path": "backend\\app\\api\\devices.py",
+      "hash": "37085af048d9b2a6f01e2eac9b6f775a2d83fc093ab2b8966499e9617b8a71d3",
+      "size": 3760,
+      "modified": 1784047675652.2986
+    },
+    {
+      "path": "backend\\app\\api\\models.py",
+      "hash": "7ac2d3ba72f820cd916dc10fab9064da4961809b181b40678e81c2f854876e8b",
+      "size": 4634,
+      "modified": 1784047675657.299
+    },
+    {
+      "path": "backend\\app\\api\\parking_zones.py",
+      "hash": "93e041304e0a2366c672d74dc16300d127f65b81d88584d7f0e8fbb754a5925e",
+      "size": 5574,
+      "modified": 1784047675662.2986
+    },
+    {
+      "path": "backend\\app\\api\\plates.py",
+      "hash": "d97c75f4cd958564c2f8ae0ec6a002d7a291dfac86c22a6cd4471acdf15d3e41",
+      "size": 3983,
+      "modified": 1784047675667.299
+    },
+    {
+      "path": "backend\\app\\api\\statistics.py",
+      "hash": "76ec6d06a18a6eadcc547b687537dc5322ba6f2db6df09b27fb034463e38e222",
+      "size": 10803,
+      "modified": 1784047675671.2986
+    },
+    {
+      "path": "backend\\app\\api\\streams.py",
+      "hash": "3c6724f7ad31a18cb3184c410cec22ebffdfb0762bfa2caa4950723571e19a8d",
+      "size": 6274,
+      "modified": 1784047675676.2988
+    },
+    {
+      "path": "backend\\app\\api\\video_upload.py",
+      "hash": "b2f24e8752bb2a3deb64d6a75fbf3a6d4f3be4fe57fa9a512f1c2bb4b722f02a",
+      "size": 4350,
+      "modified": 1784047675681.2986
+    },
+    {
+      "path": "backend\\app\\api\\websocket.py",
+      "hash": "e2b6fdf1c9fd1b519a730f7004d2b39d9f8ad4c20b0b3ca0b42fe6e6dad9c57e",
+      "size": 10530,
+      "modified": 1784047675686.3
+    },
+    {
+      "path": "backend\\app\\api\\whitelist.py",
+      "hash": "b1d058dce0ae5bc77d1eb84e2e9747d5093c176b7647a458dcee081e371af978",
+      "size": 5652,
+      "modified": 1784047675692.299
+    },
+    {
+      "path": "backend\\app\\api\\__init__.py",
+      "hash": "1666317cee56a9c065524a268f0905b51304c6f3538d39b6c04b580bbaa26a5a",
+      "size": 64,
+      "modified": 1784047675627.738
+    }
+  ],
+  "tree": {
+    "hash": "77f61536a0af3484aa777dddacd697af35b363361b55075b04f7a8fc05b16698",
+    "left": {
+      "hash": "7591b26045cfcda1a7b6b9bae9cfc215e119e9a746731aa87114c993b1acb285",
+      "left": {
+        "hash": "3a775a20404f1582ea5d3baf3dd8d6cd659aedc8748cb6c313e86d0416f97a13",
+        "left": {
+          "hash": "e2d56a541dd378cdbf2dfa8f3ff6fe0cc5818bb9e23e1833e318895a6d6d83de",
+          "left": {
+            "hash": "d78d730e87c7a6fd0b66a5bcc2071bacacd213755658573f6e01f9397494dd39",
+            "left": {
+              "hash": "db09de3fc7aab594ce30ba11b10c012e92640fceb5ec29b8ff95861faad43fcd",
+              "left": {
+                "hash": "1666317cee56a9c065524a268f0905b51304c6f3538d39b6c04b580bbaa26a5a",
+                "file": {
+                  "path": "backend\\app\\api\\__init__.py",
+                  "hash": "1666317cee56a9c065524a268f0905b51304c6f3538d39b6c04b580bbaa26a5a",
+                  "size": 64,
+                  "modified": 1784047675627.738
+                }
+              },
+              "right": {
+                "hash": "76d8001a5b542a14fc5a9cb7543179a0d8390523206a5be6780b1cd904394bf4",
+                "file": {
+                  "path": "backend\\app\\api\\alerts.py",
+                  "hash": "76d8001a5b542a14fc5a9cb7543179a0d8390523206a5be6780b1cd904394bf4",
+                  "size": 4010,
+                  "modified": 1784047675632.7493
+                }
+              }
+            },
+            "right": {
+              "hash": "cb61a48f431d06bc5404c1b55c9d1f92fb9273ebb71bbb4eeb9b77d0f45fec99",
+              "left": {
+                "hash": "bb1ff6a22685f848d0ecd26896f796a80ac0e7581c39ab876a45a41a989334f9",
+                "file": {
+                  "path": "backend\\app\\api\\api.py",
+                  "hash": "bb1ff6a22685f848d0ecd26896f796a80ac0e7581c39ab876a45a41a989334f9",
+                  "size": 1425,
+                  "modified": 1784047675637.7495
+                }
+              },
+              "right": {
+                "hash": "95822f70730a4473877ef493f7fb13df8e90c0791b57c6769439d68abd49dbb3",
+                "file": {
+                  "path": "backend\\app\\api\\auth.py",
+                  "hash": "95822f70730a4473877ef493f7fb13df8e90c0791b57c6769439d68abd49dbb3",
+                  "size": 2769,
+                  "modified": 1784047675641.7832
+                }
+              }
+            }
+          },
+          "right": {
+            "hash": "6a0b0e330917d6e834ed5f200c6edc50cd32272f020ded804eb430185dd5840d",
+            "left": {
+              "hash": "84af8830b29c96c40137249b63cb99066243731cf2d6b00c140aff10c57c0700",
+              "left": {
+                "hash": "f0b77c9e57bc81652a3bf801126f5a1f6bc2819584b70874770ed46c738b7c84",
+                "file": {
+                  "path": "backend\\app\\api\\configs.py",
+                  "hash": "f0b77c9e57bc81652a3bf801126f5a1f6bc2819584b70874770ed46c738b7c84",
+                  "size": 5995,
+                  "modified": 1784047675647.2986
+                }
+              },
+              "right": {
+                "hash": "37085af048d9b2a6f01e2eac9b6f775a2d83fc093ab2b8966499e9617b8a71d3",
+                "file": {
+                  "path": "backend\\app\\api\\devices.py",
+                  "hash": "37085af048d9b2a6f01e2eac9b6f775a2d83fc093ab2b8966499e9617b8a71d3",
+                  "size": 3760,
+                  "modified": 1784047675652.2986
+                }
+              }
+            },
+            "right": {
+              "hash": "fde198c67c473a0aeda091eb175bb703c61199ce1cf7ccdaa9aefd05b354f903",
+              "left": {
+                "hash": "7ac2d3ba72f820cd916dc10fab9064da4961809b181b40678e81c2f854876e8b",
+                "file": {
+                  "path": "backend\\app\\api\\models.py",
+                  "hash": "7ac2d3ba72f820cd916dc10fab9064da4961809b181b40678e81c2f854876e8b",
+                  "size": 4634,
+                  "modified": 1784047675657.299
+                }
+              },
+              "right": {
+                "hash": "93e041304e0a2366c672d74dc16300d127f65b81d88584d7f0e8fbb754a5925e",
+                "file": {
+                  "path": "backend\\app\\api\\parking_zones.py",
+                  "hash": "93e041304e0a2366c672d74dc16300d127f65b81d88584d7f0e8fbb754a5925e",
+                  "size": 5574,
+                  "modified": 1784047675662.2986
+                }
+              }
+            }
+          }
+        },
+        "right": {
+          "hash": "34c24ba7dafcd9d2f43f6c2e9058a3abb425b9712fd94cbdf5979edd5c02da10",
+          "left": {
+            "hash": "373ed50863dcc7d09d3b13f3ade8d1835fe92a4966a2e7c55a9403240eda11ff",
+            "left": {
+              "hash": "434e0d167b0d4aee473af89b2896eb736fcc354339673e2b1728905ae76b6380",
+              "left": {
+                "hash": "d97c75f4cd958564c2f8ae0ec6a002d7a291dfac86c22a6cd4471acdf15d3e41",
+                "file": {
+                  "path": "backend\\app\\api\\plates.py",
+                  "hash": "d97c75f4cd958564c2f8ae0ec6a002d7a291dfac86c22a6cd4471acdf15d3e41",
+                  "size": 3983,
+                  "modified": 1784047675667.299
+                }
+              },
+              "right": {
+                "hash": "76ec6d06a18a6eadcc547b687537dc5322ba6f2db6df09b27fb034463e38e222",
+                "file": {
+                  "path": "backend\\app\\api\\statistics.py",
+                  "hash": "76ec6d06a18a6eadcc547b687537dc5322ba6f2db6df09b27fb034463e38e222",
+                  "size": 10803,
+                  "modified": 1784047675671.2986
+                }
+              }
+            },
+            "right": {
+              "hash": "6f20d0ec9d90ebb9347b35da51bdcb8d1091a459a7abbb72c23ee174cbe1dce6",
+              "left": {
+                "hash": "3c6724f7ad31a18cb3184c410cec22ebffdfb0762bfa2caa4950723571e19a8d",
+                "file": {
+                  "path": "backend\\app\\api\\streams.py",
+                  "hash": "3c6724f7ad31a18cb3184c410cec22ebffdfb0762bfa2caa4950723571e19a8d",
+                  "size": 6274,
+                  "modified": 1784047675676.2988
+                }
+              },
+              "right": {
+                "hash": "b2f24e8752bb2a3deb64d6a75fbf3a6d4f3be4fe57fa9a512f1c2bb4b722f02a",
+                "file": {
+                  "path": "backend\\app\\api\\video_upload.py",
+                  "hash": "b2f24e8752bb2a3deb64d6a75fbf3a6d4f3be4fe57fa9a512f1c2bb4b722f02a",
+                  "size": 4350,
+                  "modified": 1784047675681.2986
+                }
+              }
+            }
+          },
+          "right": {
+            "hash": "0967f395285c838fdbed52a4260a96bba8be4fb016086320ff50814aff6e23f0",
+            "left": {
+              "hash": "b0e950e771a8dd4a4f0c2fd139deb743d61898811de1c7218616bc32ad11260f",
+              "left": {
+                "hash": "e2b6fdf1c9fd1b519a730f7004d2b39d9f8ad4c20b0b3ca0b42fe6e6dad9c57e",
+                "file": {
+                  "path": "backend\\app\\api\\websocket.py",
+                  "hash": "e2b6fdf1c9fd1b519a730f7004d2b39d9f8ad4c20b0b3ca0b42fe6e6dad9c57e",
+                  "size": 10530,
+                  "modified": 1784047675686.3
+                }
+              },
+              "right": {
+                "hash": "b1d058dce0ae5bc77d1eb84e2e9747d5093c176b7647a458dcee081e371af978",
+                "file": {
+                  "path": "backend\\app\\api\\whitelist.py",
+                  "hash": "b1d058dce0ae5bc77d1eb84e2e9747d5093c176b7647a458dcee081e371af978",
+                  "size": 5652,
+                  "modified": 1784047675692.299
+                }
+              }
+            },
+            "right": {
+              "hash": "860892d0484c4660d61e6e68090527a78175c3edda794fbc6682498bd30ab122",
+              "left": {
+                "hash": "29771e97cf32d788df4bbfc8aace20c259d13de2f6545fe1fe23d32572a67e03",
+                "file": {
+                  "path": "backend\\app\\core\\__init__.py",
+                  "hash": "29771e97cf32d788df4bbfc8aace20c259d13de2f6545fe1fe23d32572a67e03",
+                  "size": 175,
+                  "modified": 1784047675701.7517
+                }
+              },
+              "right": {
+                "hash": "2b55cb86709baa3657f59901d6dd2a39104a77524b9dd8afa7f5f3226f116515",
+                "file": {
+                  "path": "backend\\app\\core\\auth_utils.py",
+                  "hash": "2b55cb86709baa3657f59901d6dd2a39104a77524b9dd8afa7f5f3226f116515",
+                  "size": 3336,
+                  "modified": 1784047675706.7522
+                }
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "hash": "c5c4d25e48dcbc6707a8f1feaeb45110d6563dee7b89e54365fe97683c87a5f6",
+        "left": {
+          "hash": "2add2490b825f2602dc3e47539eb877aa9cf4ff7ac834ace807a52f2b12f34bb",
+          "left": {
+            "hash": "b6bb403d04f56f204ae00c0c5f5ab7c20b4adce273d79c6941473a64f123a8ed",
+            "left": {
+              "hash": "38a357ff7282b2c39f1aea6012fc961f4023c25d2ae2e65572fb0e66000b6370",
+              "left": {
+                "hash": "1733779def5729647e458395de5a6ec07243862bfeb450101274394563cbe467",
+                "file": {
+                  "path": "backend\\app\\core\\config.py",
+                  "hash": "1733779def5729647e458395de5a6ec07243862bfeb450101274394563cbe467",
+                  "size": 3226,
+                  "modified": 1784047675712.7517
+                }
+              },
+              "right": {
+                "hash": "c4b634fc03f8d2a70800ae8850e5742f89bcb75129be87156d80957eb499d333",
+                "file": {
+                  "path": "backend\\app\\core\\database.py",
+                  "hash": "c4b634fc03f8d2a70800ae8850e5742f89bcb75129be87156d80957eb499d333",
+                  "size": 683,
+                  "modified": 1784047675718.7517
+                }
+              }
+            },
+            "right": {
+              "hash": "62d194727c3c09d10c69be661922ed2516a19ec61373241fd77e8d079ee6e625",
+              "left": {
+                "hash": "598fffe26735ee26467321d7e79be4165863503330429512455bc84c919ad1e6",
+                "file": {
+                  "path": "backend\\app\\core\\db_persistence.py",
+                  "hash": "598fffe26735ee26467321d7e79be4165863503330429512455bc84c919ad1e6",
+                  "size": 7586,
+                  "modified": 1784047675722.7524
+                }
+              },
+              "right": {
+                "hash": "dc45ac21b6d388e33f5e6d4f1d544606ed1b6987d24ffe0bc6bf716ad76b3a93",
+                "file": {
+                  "path": "backend\\app\\main.py",
+                  "hash": "dc45ac21b6d388e33f5e6d4f1d544606ed1b6987d24ffe0bc6bf716ad76b3a93",
+                  "size": 7762,
+                  "modified": 1784047675620.334
+                }
+              }
+            }
+          },
+          "right": {
+            "hash": "67878ba947d8f246649ae598f06023e28683a1d7ca2b8085e68e238c4d5e90af",
+            "left": {
+              "hash": "31d9ec2994a42cccde2a47e232f2082b33ab62625d25fe17e10ac449eb550a3f",
+              "left": {
+                "hash": "11d9ce25ab079cef337b517a230ec7e5ff78f7cb3edf481d9cb7b8a740de4115",
+                "file": {
+                  "path": "backend\\app\\schemas\\__init__.py",
+                  "hash": "11d9ce25ab079cef337b517a230ec7e5ff78f7cb3edf481d9cb7b8a740de4115",
+                  "size": 1029,
+                  "modified": 1784047675733.5586
+                }
+              },
+              "right": {
+                "hash": "b7eb4cc18dd9ed8bec5234c90ead5d7ef3e2355092b1d383c6beebec58f90de4",
+                "file": {
+                  "path": "backend\\app\\schemas\\schemas.py",
+                  "hash": "b7eb4cc18dd9ed8bec5234c90ead5d7ef3e2355092b1d383c6beebec58f90de4",
+                  "size": 10001,
+                  "modified": 1784047675738.5586
+                }
+              }
+            },
+            "right": {
+              "hash": "040f07f81fad266df490ea88d7402d19c9a54477361e05a72d1b03716020ae7c",
+              "left": {
+                "hash": "b9e97c9e76cd2227785b4a63917e788a258d43277841e62dd74e5336b5632f5b",
+                "file": {
+                  "path": "backend\\app\\services\\model_service.py",
+                  "hash": "b9e97c9e76cd2227785b4a63917e788a258d43277841e62dd74e5336b5632f5b",
+                  "size": 66851,
+                  "modified": 1784047675748.0828
+                }
+              },
+              "right": {
+                "hash": "5b8cfaf231584d3be06066c34bfe0084f9fa216fa1cd4303bdf5639bbe83b0ee",
+                "file": {
+                  "path": "backend\\app\\services\\video_service.py",
+                  "hash": "5b8cfaf231584d3be06066c34bfe0084f9fa216fa1cd4303bdf5639bbe83b0ee",
+                  "size": 19650,
+                  "modified": 1784047675752.082
+                }
+              }
+            }
+          }
+        },
+        "right": {
+          "hash": "c88f5e79f44ff4e6b6637bb172bf4f1b582bbc2caef4dc4d8095f82280a7e0c4",
+          "left": {
+            "hash": "1532d46a16098c3b09c73c4aa078abab4e7a19635056e4ae2bf05b25460cd2b0",
+            "left": {
+              "hash": "62f06121de88761cff14ac5e9f8883bfe0c89ff06c239d2330bc0759db93bc64",
+              "left": {
+                "hash": "388e00f5fb7e120faceb58d69af2dc04aec976696eebd25808f942f911a7cd6b",
+                "file": {
+                  "path": "debug_routes.py",
+                  "hash": "388e00f5fb7e120faceb58d69af2dc04aec976696eebd25808f942f911a7cd6b",
+                  "size": 1607,
+                  "modified": 1784047675597.3333
+                }
+              },
+              "right": {
+                "hash": "a79bc0ff1a81faa8656c510f4a8da58de3e5a7ecf6cc64015c618475202c7df9",
+                "file": {
+                  "path": "frontend\\src\\api\\alerts.js",
+                  "hash": "a79bc0ff1a81faa8656c510f4a8da58de3e5a7ecf6cc64015c618475202c7df9",
+                  "size": 517,
+                  "modified": 1784047675801.251
+                }
+              }
+            },
+            "right": {
+              "hash": "9deaa8ee81a78829e7453289542dc7ff9331d5b762148692a2a986d8c7e89155",
+              "left": {
+                "hash": "b84335d707c0318a49b099c51200ab538246c1e44dfe095f9616d4d6150b66c5",
+                "file": {
+                  "path": "frontend\\src\\api\\auth.js",
+                  "hash": "b84335d707c0318a49b099c51200ab538246c1e44dfe095f9616d4d6150b66c5",
+                  "size": 571,
+                  "modified": 1784047675805.2534
+                }
+              },
+              "right": {
+                "hash": "ebbc88b9a29befbe78caee19be5dba3224291dfdba77b6b3cba822e29f417b46",
+                "file": {
+                  "path": "frontend\\src\\api\\devices.js",
+                  "hash": "ebbc88b9a29befbe78caee19be5dba3224291dfdba77b6b3cba822e29f417b46",
+                  "size": 627,
+                  "modified": 1784047675809.252
+                }
+              }
+            }
+          },
+          "right": {
+            "hash": "6e50b5e62d8330cc14b4886933bd815f4f96b964399c45e594b4872a259cec81",
+            "left": {
+              "hash": "9270b66d1c3ab4e8e5d51f6aa811d51d1f6c5a36a8f2dade40a1b093fd1bc2b6",
+              "left": {
+                "hash": "fb19ef2ddbb7182c41d97b0f605db8e70772453c4f1cd736bdf4afc1ffe3b76a",
+                "file": {
+                  "path": "frontend\\src\\api\\index.js",
+                  "hash": "fb19ef2ddbb7182c41d97b0f605db8e70772453c4f1cd736bdf4afc1ffe3b76a",
+                  "size": 4777,
+                  "modified": 1784047675813.2527
+                }
+              },
+              "right": {
+                "hash": "c855a6affa9ced0dc3219f60180244e189a0371a69429efcc0c124ad67b8f3e1",
+                "file": {
+                  "path": "frontend\\src\\api\\models.js",
+                  "hash": "c855a6affa9ced0dc3219f60180244e189a0371a69429efcc0c124ad67b8f3e1",
+                  "size": 1251,
+                  "modified": 1784047675817.253
+                }
+              }
+            },
+            "right": {
+              "hash": "43c4de5a43d3e2b1d89d539f1c62accb9be8b413126b2a839146e9493288d95a",
+              "left": {
+                "hash": "15a5f831ddf84c643b7e7b8a52d75479d05f56104422e0b93e452a22e5a22d28",
+                "file": {
+                  "path": "frontend\\src\\api\\plates.js",
+                  "hash": "15a5f831ddf84c643b7e7b8a52d75479d05f56104422e0b93e452a22e5a22d28",
+                  "size": 540,
+                  "modified": 1784047675821.253
+                }
+              },
+              "right": {
+                "hash": "8fddb7dc1ccddbbebaed63f53f0730289bc6c9a74d2f9d3ff99935772701434f",
+                "file": {
+                  "path": "frontend\\src\\api\\request.js",
+                  "hash": "8fddb7dc1ccddbbebaed63f53f0730289bc6c9a74d2f9d3ff99935772701434f",
+                  "size": 1793,
+                  "modified": 1784047675825.252
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "hash": "a4e28b7db4c8bc67785d266cc3593dc7627049bdb7d186a41b5be9dc18f71184",
+      "left": {
+        "hash": "68ced8a90a357260b6537484cae3595716a0dbd9b746bbe3cc8907e9f11db9f8",
+        "left": {
+          "hash": "f2f8ff4b41140776d8d9fdf3916ee66ce6e5a3518087663bdcd59d3324265188",
+          "left": {
+            "hash": "cd32b0fb25a98feb439df65c832df8bb96ff131ffedf991a62d6a05e708f8483",
+            "left": {
+              "hash": "d759e50b3d7c0411b560e62cea18e59abcefca2dbffac2a6742354a4e232d596",
+              "left": {
+                "hash": "66de3bb8d1a27b415aee93027082f101ad3592edbaae22c8aa878d24fbfc3c4b",
+                "file": {
+                  "path": "frontend\\src\\api\\statistics.js",
+                  "hash": "66de3bb8d1a27b415aee93027082f101ad3592edbaae22c8aa878d24fbfc3c4b",
+                  "size": 1706,
+                  "modified": 1784047675829.2522
+                }
+              },
+              "right": {
+                "hash": "8942511027c2ee8fcc1332345a15773c822e0651d9e54ce1d97833dbc3a005c9",
+                "file": {
+                  "path": "frontend\\src\\api\\whitelist.js",
+                  "hash": "8942511027c2ee8fcc1332345a15773c822e0651d9e54ce1d97833dbc3a005c9",
+                  "size": 1561,
+                  "modified": 1784047675833.257
+                }
+              }
+            },
+            "right": {
+              "hash": "3ee4806aadebb73391cf954cec083bb1fd8c766eecb0d3658a7e574e6c7d6ff6",
+              "left": {
+                "hash": "ebd28765511a588108b9ddea97d3264d99a76f815bc49944a1d2e8245d30999f",
+                "file": {
+                  "path": "frontend\\src\\App.vue",
+                  "hash": "ebd28765511a588108b9ddea97d3264d99a76f815bc49944a1d2e8245d30999f",
+                  "size": 8004,
+                  "modified": 1784047675788.2517
+                }
+              },
+              "right": {
+                "hash": "e772ebfc16ed7d57c4ae84f87545d9411e18a63fe8c5a1418765aff5ca8bc91b",
+                "file": {
+                  "path": "frontend\\src\\components\\FlvPlayer.vue",
+                  "hash": "e772ebfc16ed7d57c4ae84f87545d9411e18a63fe8c5a1418765aff5ca8bc91b",
+                  "size": 6138,
+                  "modified": 1784047675842.258
+                }
+              }
+            }
+          },
+          "right": {
+            "hash": "9d36ae81e694ed20f81d2f48d87373d5e8681000f944960721bb050f414a2a68",
+            "left": {
+              "hash": "d5aa26ac5d4d24c5518c1211e8d204c0ce0c608661da1818a2313819a2d30b3c",
+              "left": {
+                "hash": "5c0793874fca9095494c2a94128e1d5ef03dfb25283383c2ab79df6d1c95c1bb",
+                "file": {
+                  "path": "frontend\\src\\components\\VideoStream.vue",
+                  "hash": "5c0793874fca9095494c2a94128e1d5ef03dfb25283383c2ab79df6d1c95c1bb",
+                  "size": 13096,
+                  "modified": 1784047675846.7632
+                }
+              },
+              "right": {
+                "hash": "1f0d2a80c4c75d25602e721462612c06d0a4bade082889bef1e846eb9619edea",
+                "file": {
+                  "path": "frontend\\src\\components\\VideoUploadBtn.vue",
+                  "hash": "1f0d2a80c4c75d25602e721462612c06d0a4bade082889bef1e846eb9619edea",
+                  "size": 1540,
+                  "modified": 1784047675851.7686
+                }
+              }
+            },
+            "right": {
+              "hash": "94d6e4a99580e4aef3d5b4eddf0bd7265af9fb8c3a2a629c5c9d4d26998b912e",
+              "left": {
+                "hash": "6db6e7f4e21a33383d4fb0fef5a44aed8dc8aced73060688a9cbdfdcf7ae697a",
+                "file": {
+                  "path": "frontend\\src\\main.js",
+                  "hash": "6db6e7f4e21a33383d4fb0fef5a44aed8dc8aced73060688a9cbdfdcf7ae697a",
+                  "size": 507,
+                  "modified": 1784047675794.2534
+                }
+              },
+              "right": {
+                "hash": "6d5f52df547adfdb732292a013ac736bd2add362c615951e4f072440e65044d1",
+                "file": {
+                  "path": "frontend\\src\\router\\index.js",
+                  "hash": "6d5f52df547adfdb732292a013ac736bd2add362c615951e4f072440e65044d1",
+                  "size": 3548,
+                  "modified": 1784047675859.7666
+                }
+              }
+            }
+          }
+        },
+        "right": {
+          "hash": "4471d82e6b33b0453ff963c7e6fb0a7dec1e63f2e53f90fd04b9d1a03c366fc3",
+          "left": {
+            "hash": "86b065d2ef38903c1177018688324cd5d04c0382ca86df8d65a26828764a161e",
+            "left": {
+              "hash": "e665276908a07977e311a9697adef79e0501ce85f9804fbc6989ea31d7229be4",
+              "left": {
+                "hash": "405a5c635b8020ec62bc933c771581cb867ff4ea057f43adcd66bc1540a1438a",
+                "file": {
+                  "path": "frontend\\src\\views\\Alerts.vue",
+                  "hash": "405a5c635b8020ec62bc933c771581cb867ff4ea057f43adcd66bc1540a1438a",
+                  "size": 9872,
+                  "modified": 1784047675869.767
+                }
+              },
+              "right": {
+                "hash": "d69686e7a2c665d7f75869fe637ad851331d44f7c4ab99c646bf318fe9224eb1",
+                "file": {
+                  "path": "frontend\\src\\views\\Devices.vue",
+                  "hash": "d69686e7a2c665d7f75869fe637ad851331d44f7c4ab99c646bf318fe9224eb1",
+                  "size": 8191,
+                  "modified": 1784047675873.7698
+                }
+              }
+            },
+            "right": {
+              "hash": "a19198f5fbb68d6f4ac476c0e55f30b2527b912ef6673b0ab847f8749a9df51f",
+              "left": {
+                "hash": "bdbc6594954f0dd20e9cea8b1fbc2d9b7ce6641624cda81a4b3572b9082bcd1b",
+                "file": {
+                  "path": "frontend\\src\\views\\Layout.vue",
+                  "hash": "bdbc6594954f0dd20e9cea8b1fbc2d9b7ce6641624cda81a4b3572b9082bcd1b",
+                  "size": 14085,
+                  "modified": 1784047675878.7693
+                }
+              },
+              "right": {
+                "hash": "e8ea64326a93659b3ff39eb23e31324ac13e0019e24835aeb401e60bc832ddac",
+                "file": {
+                  "path": "frontend\\src\\views\\Login.vue",
+                  "hash": "e8ea64326a93659b3ff39eb23e31324ac13e0019e24835aeb401e60bc832ddac",
+                  "size": 7246,
+                  "modified": 1784047675883.769
+                }
+              }
+            }
+          },
+          "right": {
+            "hash": "46c5042ec2ca5cbd2e93d2bd8be5fa4055837fb19af4bef75ff2a214bc5a6ac4",
+            "left": {
+              "hash": "9e20f728f91d284363059faa46d5605bf45113aff2b07ed4dd613cc0fffb8483",
+              "left": {
+                "hash": "e3fba7b1570f6b8f6592d83b2f2cbd2f1066eecf1649d6429410e83fef80b67b",
+                "file": {
+                  "path": "frontend\\src\\views\\monitor\\CongestionMonitor.vue",
+                  "hash": "e3fba7b1570f6b8f6592d83b2f2cbd2f1066eecf1649d6429410e83fef80b67b",
+                  "size": 7675,
+                  "modified": 1784047675907.808
+                }
+              },
+              "right": {
+                "hash": "b4beecbc19c1744795c2a3b05f8b0ea60e408b9771e1cd6c4d5bfde159672912",
+                "file": {
+                  "path": "frontend\\src\\views\\monitor\\GateMonitor.vue",
+                  "hash": "b4beecbc19c1744795c2a3b05f8b0ea60e408b9771e1cd6c4d5bfde159672912",
+                  "size": 18534,
+                  "modified": 1784047675912.8083
+                }
+              }
+            },
+            "right": {
+              "hash": "a3f727c222ab8223a63c7d8d9732dc0cdcb04e3920ddbd349951b260c10be950",
+              "left": {
+                "hash": "7f932905bf4f8d2ba74113ff1199d304b0b14f9cf1117aa16ca097e3575fddc6",
+                "file": {
+                  "path": "frontend\\src\\views\\monitor\\ParkingMonitor.vue",
+                  "hash": "7f932905bf4f8d2ba74113ff1199d304b0b14f9cf1117aa16ca097e3575fddc6",
+                  "size": 16201,
+                  "modified": 1784047675917.8086
+                }
+              },
+              "right": {
+                "hash": "678549d574d1659be83ef10bb83bb3a7eb75735e8a43d7964c80f56009a67b8b",
+                "file": {
+                  "path": "frontend\\src\\views\\monitor\\RoadMonitor.vue",
+                  "hash": "678549d574d1659be83ef10bb83bb3a7eb75735e8a43d7964c80f56009a67b8b",
+                  "size": 7250,
+                  "modified": 1784047675922.8079
+                }
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "hash": "fa1fa97bc862da0d80bd0123779fa90c9d4ea76ee80928ca92cfe399ab73e7d6",
+        "left": {
+          "hash": "04892a743fa8871232b9c325dc5249d1d177250c1c498512d441a37352bc689c",
+          "left": {
+            "hash": "561c42443540a6f38af659cb4047789892c561659b0246798fa4610d32450b7b",
+            "file": {
+              "path": "frontend\\src\\views\\Statistics.vue",
+              "hash": "561c42443540a6f38af659cb4047789892c561659b0246798fa4610d32450b7b",
+              "size": 15953,
+              "modified": 1784047675888.7695
+            }
+          },
+          "right": {
+            "hash": "03913079dbf22f6ea089875952b8e87b3e0f6c4748e4b6ffa1ab1cd22475b094",
+            "file": {
+              "path": "frontend\\src\\views\\System.vue",
+              "hash": "03913079dbf22f6ea089875952b8e87b3e0f6c4748e4b6ffa1ab1cd22475b094",
+              "size": 13198,
+              "modified": 1784047675892.769
+            }
+          }
+        },
+        "right": {
+          "hash": "ce9d26dfb7f7a717452b5c6f00b2eecbda8eca720220f0a693f5c2489c9f32ae",
+          "left": {
+            "hash": "0663a2fa2f21b49864fe3b1c454ad1d8a504831139210b8f3fd01a4f11fba019",
+            "file": {
+              "path": "frontend\\src\\views\\Whitelist.vue",
+              "hash": "0663a2fa2f21b49864fe3b1c454ad1d8a504831139210b8f3fd01a4f11fba019",
+              "size": 13483,
+              "modified": 1784047675898.7698
+            }
+          },
+          "right": {
+            "hash": "81b609b3f4ae7da983daf0452601c4f876fa92dffd5078f539cbb39642294646",
+            "file": {
+              "path": "frontend\\vite.config.js",
+              "hash": "81b609b3f4ae7da983daf0452601c4f876fa92dffd5078f539cbb39642294646",
+              "size": 453,
+              "modified": 1784047675778.2527
+            }
+          }
+        }
+      }
+    }
+  }
+}
